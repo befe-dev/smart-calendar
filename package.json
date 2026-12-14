@@ -1,0 +1,28 @@
+{
+  "name": "smart-calendar",
+  "version": "1.0.0",
+  "description": "Files: index.html, css/style.css, js/app.js, manifest.json, sw.js, icons/icon.svg",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/befe-dev/smart-calendar.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/befe-dev/smart-calendar/issues"
+  },
+  "homepage": "https://github.com/befe-dev/smart-calendar#readme",
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0"
+  }
+}
