@@ -70,7 +70,24 @@ function dashboard(){
  <div class="stats"><div class="card"><b>${S.events.length}</b><span>Total events</span></div><div class="card"><b>${evOn(t).length}</b><span>Today's events</span></div><div class="card"><b>${pend.length}</b><span>Pending tasks</span></div><div class="card"><b>${S.tasks.length-pend.length}</b><span>Completed</span></div><div class="card"><b>${od}</b><span>Overdue</span></div></div>
  <div class="two"><div class="card"><b>Today's schedule</b>${evList(evOn(t),'Nothing scheduled today.')}</div>
  <div class="card"><b>Upcoming events</b>${evList(up,'No upcoming events.',true)}</div>
- <div class="card"><b>Pending tasks</b>${pend.slice(0,5).map(taskRow).join('')||'<div class="empty">All caught up 🎉</div>'}</div></div>`}
+ <div class="card"><b>Pending tasks</b>${pend.slice(0,5).map(taskRow).join('')||'<div class="empty">All caught up 🎉</div>'}</div></div>
+
+<footer style="text-align:center; padding:24px 10px 12px; margin-top:20px; border-top:1px solid var(--line);">
+
+    <div style="font-size:13px; font-weight:600;">
+        Developed by: Befkadu Mersha
+    </div>
+
+    <div style="font-size:11px; color:var(--muted); margin-top:4px;">
+        ID: 01769/17
+    </div>
+
+    <div style="font-size:11px; color:var(--muted); margin-top:4px;">
+        © 2026 Smart Calendar
+    </div>
+
+</footer>`;
+}
 function evList(a,empty,showDate){return a.length?a.map(e=>`<div class="row" style="cursor:pointer" onclick="evModal('${e.id}')"><span class="dot" style="background:${CATS[e.cat]||'#888'}"></span><div class="grow">${esc(e.title)}<div class="mu">${showDate?dualFmt(e.date)+' · ':''}${esc(e.start||'All day')}${e.end?'–'+esc(e.end):''}</div></div></div>`).join(''):`<div class="empty">${empty}</div>`}
 function calendar(){
  const y=cal.getFullYear(),m=cal.getMonth();
