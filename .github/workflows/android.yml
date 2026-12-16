@@ -36,9 +36,12 @@ jobs:
           cd android
           chmod +x gradlew
           ./gradlew assembleDebug
+      - name: Rename APK
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk android/app/build/outputs/apk/debug/Smart_Calendar.apk
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: Smart-Calendar-APK
-          path: android/app/build/outputs/apk/debug/Smart-Calendar.apk
+          path: android/app/build/outputs/apk/debug/Smart_Calendar.apk
